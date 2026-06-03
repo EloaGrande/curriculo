@@ -1,0 +1,28 @@
+.content {
+    background-color: rgb(235, 235, 235);
+    display: contents;
+}
+
+.content h2 {
+    font-size: 70px;
+    display: flex;
+    margin: 2px;
+    padding: 0px;
+}
+
+.content li {
+    font-size: 20px;
+}
+
+.content h3 {
+    font-size: medium;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 0%;
+
+}
+
+.content img {
+    border-radius: 50%;
+    width: 150px;
+    box-shadow: 2px 2px 20px black;
+}

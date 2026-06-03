@@ -1,0 +1,37 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color:  rgb(228, 226, 226);
+    padding: 40px;
+    display: block;
+    text-align: center;
+}
+body h1 {
+    font-size: 40px;
+    margin: 2px;
+}
+body h2 {
+    font-size: 20px;
+}
+
+header {
+    padding: 20px;
+}
+
+.content {
+    background-color: rgb(235, 235, 235);
+    display: contents;
+}
+.content h2 {
+    font-size: 25px;
+}
+.content li {
+    font-size: 20px;
+}
+
+.corpo p {
+    font-size: 17px;
+}
+
+.corpo h2 {
+    margin: 20px;
+}

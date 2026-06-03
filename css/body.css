@@ -1,0 +1,14 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color:  rgb(245, 245, 245);
+    padding: 40px;
+}
+
+body h1 {
+    font-size: 40px;
+    margin: 2px;
+}
+
+body h2 {
+    font-size: 20px;
+}
